@@ -1,4 +1,4 @@
-FROM node:22.17-alpine3.22 AS base
+FROM node:26.3-alpine3.22 AS base
 
 # Rebuild the source code only when needed
 FROM base AS builder
