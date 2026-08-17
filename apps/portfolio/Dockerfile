@@ -1,5 +1,5 @@
 # Multi-stage Dockerfile for Standalone Next.js App
-FROM node:22.17-alpine3.22 AS base
+FROM node:26.3-alpine3.22 AS base
 
 # 1. Install dependencies only when needed
 FROM base AS deps
