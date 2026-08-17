@@ -1,0 +1,83 @@
+import { Meta, Title, Subtitle } from '@storybook/addon-docs/blocks';
+
+<Meta title="Introduction" />
+
+<Title>BaseWebRepo</Title>
+<Subtitle>UI Template für Primitives, Patterns und skalierbare Produktseiten</Subtitle>
+
+BaseWebRepo ist unser wiederverwendbares UI-System für neue Projekte.  
+Der Fokus liegt auf klaren Primitives, konsistenter Komposition und einer Dokumentation, die direkt im Code lebt.
+
+## Was BaseWebRepo ist
+
+BaseWebRepo ist ein Template für produktionsreife UI-Bausteine.  
+Wir trennen bewusst zwischen:
+
+- **Primitives** für die kleinsten wiederverwendbaren Bausteine.
+- **Pattern-Components** für echte Seitenabschnitte.
+- **Storybook** als zentrale Arbeits- und Dokumentationsoberfläche.
+
+## Aufbau
+
+Jede Component folgt dem festen 4-Dateien-Standard:
+
+- `component-name.types.ts`
+- `component-name.styles.ts`
+- `component-name.tsx`
+- `index.ts`
+
+So bleibt jede Komponente leicht lesbar, erweiterbar und konsistent.
+
+## Wo du was findest
+
+- **Primitives**: Button, Input, Select, Checkbox, Badge, Card, Alert und mehr.
+- **Layout**: Container, Section, Stack, Grid, Divider.
+- **Typografy & Media**: Heading, Text, Link, Icon.
+- **Pattern-Sections**: Hero, Trust Bar, Feature Overview, Split Section, CTA Section, FAQ, Testimonials, Pricing.
+
+## Wie wir arbeiten
+
+1. Zuerst wird die Primitive oder Pattern-Komponente gebaut.
+2. Danach kommt die co-located Storybook-Story.
+3. Anschließend prüfen wir Varianten, States und Content-Längen direkt in Storybook.
+4. Erst danach wird die Komponente in echte Screens eingebaut.
+
+## Roadmap
+
+### Jetzt
+
+- Form Components sauber finalisieren.
+- Storybook für alle bestehenden Components als lebende Referenz nutzen.
+- Pattern-Schicht auf den vorhandenen Primitives aufbauen.
+
+### Als Nächstes
+
+- Hero.
+- Social Proof / Trust Bar.
+- Feature Overview.
+- Benefits Section.
+- Split Section.
+
+### Danach
+
+- CTA Section.
+- FAQ Section.
+- Testimonials.
+- Pricing Section.
+- Footer Teaser / Final CTA.
+
+## Warum Storybook wichtig ist
+
+Storybook ist unser zentraler Ort für:
+
+- visuelle Prüfung,
+- dokumentierte Varianten,
+- nachvollziehbare States,
+- und wiederverwendbare Pattern-Demos.
+
+Das hält das Template schlank und die UI-Doku nah am Code.
+
+## Ziel
+
+BaseWebRepo soll neue Projekte schneller, sauberer und konsistenter machen.  
+Die Komponenten sind nicht nur Bausteine, sondern ein wachsendes System mit klarer Struktur und hoher Wiederverwendbarkeit.

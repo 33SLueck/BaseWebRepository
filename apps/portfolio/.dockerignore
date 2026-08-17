@@ -1,0 +1,8 @@
+node_modules
+.next
+.git
+out
+build
+Dockerfile
+.dockerignore
+pnpm-debug.log

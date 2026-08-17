@@ -1,0 +1,35 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "Prettier: Write",
+      "type": "shell",
+      "command": "npx prettier . --write",
+      "problemMatcher": []
+    },
+    {
+      "label": "ESLint: Check",
+      "type": "shell",
+      "command": "npx eslint .",
+      "problemMatcher": []
+    },
+    {
+      "label": "ESLint: Fix",
+      "type": "shell",
+      "command": "npx eslint . --fix",
+      "problemMatcher": []
+    },
+    {
+      "label": "Next: Dev",
+      "type": "shell",
+      "command": "npm run dev",
+      "problemMatcher": []
+    },
+    {
+      "label": "Next: Build",
+      "type": "shell",
+      "command": "npm run build",
+      "problemMatcher": []
+    }
+  ]
+}

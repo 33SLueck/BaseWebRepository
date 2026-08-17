@@ -1,0 +1,46 @@
+{
+  "editor.formatOnSave": false,
+  "editor.defaultFormatter": "esbenp.prettier-vscode",
+  "editor.codeActionsOnSave": {
+    "source.fixAll.eslint": "explicit"
+  },
+  "eslint.validate": ["javascript", "javascriptreact", "typescript", "typescriptreact"],
+  "files.eol": "\n",
+  "actionButtons": {
+    "defaultColor": "#ffffff",
+    "reloadButton": "↻",
+    "loadNpmCommands": false,
+    "commands": [
+      {
+        "name": "Prettier",
+        "color": "#f7b93e",
+        "command": "pnpm prettier --write .",
+        "singleInstance": true
+      },
+      {
+        "name": "ESLint",
+        "color": "#8e7dff",
+        "command": "pnpm eslint .",
+        "singleInstance": true
+      },
+      {
+        "name": "ESLint Fix",
+        "color": "#4ec9b0",
+        "command": "pnpm eslint . --fix",
+        "singleInstance": true
+      },
+      {
+        "name": "Dev",
+        "color": "#61dafb",
+        "command": "pnpm dev",
+        "singleInstance": true
+      },
+      {
+        "name": "Build",
+        "color": "#98c379",
+        "command": "pnpm build",
+        "singleInstance": true
+      }
+    ]
+  }
+}
